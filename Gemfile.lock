@@ -68,7 +68,7 @@ GEM
     regexp_parser (2.13.4)
     reline (0.6.3)
       io-console (~> 0.5)
-    rexml (3.4.4)
+    rexml (3.4.5)
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
@@ -118,9 +118,9 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    webmock (3.42.0)
+    webmock (4.2.0)
       addressable (>= 2.8.0)
-      crack (>= 0.3.2)
+      crack (>= 0.4.6)
       hashdiff (>= 0.4.0, < 2.0.0)
     webrick (1.9.2)
 
@@ -145,7 +145,7 @@ DEPENDENCIES
   sinatra (~> 4.0)
   sinatra-contrib (~> 4.0)
   stream_lines!
-  webmock (~> 3.0)
+  webmock (~> 4.2)
   webrick (~> 1.7)
 
 BUNDLED WITH

@@ -44,5 +44,5 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'sinatra', '~> 4.0'
   spec.add_development_dependency 'sinatra-contrib', '~> 4.0'
   spec.add_development_dependency 'webrick', '~> 1.7'
-  spec.add_development_dependency 'webmock', '~> 3.0'
+  spec.add_development_dependency 'webmock', '~> 4.2'
 end
